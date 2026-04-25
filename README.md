@@ -2,6 +2,10 @@
 
 [简体中文](README.zh-CN.md) | English
 
+<p align="center">
+  <img src="assets/readme-hero-banner.png" alt="AI Director Skills hero image" width="100%">
+</p>
+
 Reusable AI-video director workflows, prompts, and production checklists.
 
 This repository turns practical AI video production experience into open, versioned Markdown workflows that can be used by humans, agents, and automation systems.

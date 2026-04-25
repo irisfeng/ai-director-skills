@@ -2,6 +2,10 @@
 
 简体中文 | [English](README.md)
 
+<p align="center">
+  <img src="assets/readme-hero-banner.png" alt="AI Director Skills hero image" width="100%">
+</p>
+
 可复用的 AI 视频导演工作流、提示词模板与生产验收清单。
 
 这个仓库把真实 AI 视频制作经验沉淀成开放、可版本化的 Markdown 工作流，方便人类创作者、AI agent 和自动化系统共同使用。
